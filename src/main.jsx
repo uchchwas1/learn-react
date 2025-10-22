@@ -10,7 +10,7 @@ createRoot(document.getElementById('root')).render(
   //   <App />
   // </StrictMode>,
   <StrictMode>
-    <TimeString time="bn"/>
+    <TimeString time="bn-BD"/>
     <Test />
     <Test />
   </StrictMode>,

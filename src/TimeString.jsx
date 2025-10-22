@@ -27,10 +27,22 @@ class TimeString extends React.Component{
 
     render(){
         const {date, local} = this.state;
+        let button;
+
+        if(local === 'bn-BD'){
+            button = (
+                <button onClick = {this.handleTimeFormat} local="en-US">en US</button>
+            );
+        }else{
+            button = (
+                <button onClick = {this.handleTimeFormat} local="bn-BD">bd BD</button>
+            );
+        }
+
         return (
             <>
                 <h2>Right Now, Time is : <span>{this.state.date.toLocaleTimeString(local)}</span></h2>
-                <button onClick = {this.handleTimeFormat} local="en-US">en US</button>
+                {button}
             </>
         );
     }
